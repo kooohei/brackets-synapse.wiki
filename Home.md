@@ -5,15 +5,20 @@ Welcome to the brackets-synapse wiki!
 ***
 
 ###Version 1.1.2###
-* **Alternation** File list in the tree view is now sorted.
-* **Fixed** The extension could not save document to file.
-* **Fixed** The extension could not make new files, directories.
+**Alternation**
+* File list in the tree view is now sorted.
+
+**Fixed**
+* The extension could not save document to file.
+* The extension could not make new files, directories.
 
 ###Version 1.1.1###
-* **Fixed** The extension could not open to the symlink file.
-  However, the extension supported to the symlink when the connected to server via the SFTP.
+**Fixed**
+* The extension could not open to the symlink file.
+* However, the extension supported to the symlink when the connected to server via the SFTP.
 
 ###Version 1.1.0###
-* **Alternation** append SFTP connection.
-* **Alternation** wildcard can use when specified exclude file. ex) '.*'   (.bash_profile etc)
+**Alternation** 
+* append SFTP connection.
+* wildcard can use when specified exclude file. ex) '.*'   (.bash_profile etc)
 * current '.', parent '..' and invisible '.*', these files will be excluded as the initial value.
