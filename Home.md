@@ -1,5 +1,14 @@
 Welcome to the brackets-synapse wiki!
 
+
+##Requested Features##
+
+***
+1. Want to sortable treeview file list.It will supported to desc and asc
+2. Change from the hostname to input able  string title by user
+3. error, other notification view.
+4. and my english skill.
+
 ##Release Note##
 
 ***
