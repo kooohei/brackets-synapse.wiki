@@ -6,6 +6,7 @@ Welcome to the brackets-synapse wiki!
 
 ###Version 1.1.2 - 1.1.4###
 **Fixed**
+* Some tiny bug.
 * Please somebody repair my head.
 
 ###Version 1.1.2###
