@@ -4,6 +4,10 @@ Welcome to the brackets-synapse wiki!
 
 ***
 
+###Version 1.1.2 - 1.1.4###
+**Fixed**
+* Please somebody repair my head.
+
 ###Version 1.1.2###
 **Alternation**
 * File list in the tree view is now sorted.
