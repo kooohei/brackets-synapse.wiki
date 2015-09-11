@@ -8,6 +8,11 @@ Welcome to the brackets-synapse wiki!
 4. and my english skill.
 
 ##Release Note##
+
+###Version 1.1.6###
+**Fixed**
+* Changed initial value for Exclude file
+
 ###Version 1.1.5###
 **Modified**
 * Changed "Exclude" value of server setting, and that supported to RegularExpression.
