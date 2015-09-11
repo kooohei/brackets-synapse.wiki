@@ -9,6 +9,10 @@ Welcome to the brackets-synapse wiki!
 
 ##Release Note##
 
+###Version 1.1.7-1.1.8###
+**Fixed**
+* Fixed to the bug when the connect to server and the could not file renamed
+
 ###Version 1.1.6###
 **Fixed**
 * Changed initial value for Exclude file
