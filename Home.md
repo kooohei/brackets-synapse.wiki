@@ -8,6 +8,9 @@ Welcome to the brackets-synapse wiki!
 4. and my english skill.
 
 ##Release Note##
+###Version 1.1.9###
+**Fixed**
+* Fixed to the bug, Could not see the all icons when launch brackets by the mac, linux.
 
 ###Version 1.1.7-1.1.8###
 **Fixed**
