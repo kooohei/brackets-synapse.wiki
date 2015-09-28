@@ -3,11 +3,22 @@ Welcome to the brackets-synapse wiki!
 
 ##Requested Features##
 1. Want to sortable treeview file list.It will supported to desc and asc
-2. Change from the hostname to input able  string title by user
-3. error, other notification view.
-4. and my english skill.
 
 ##Release Note##
+
+##Version 1.2.0###
+**Fixed**
+* Treeview scrollbar could not scroll to bottom.
+* Could not see all files in treeview when connected to server.
+* Could not choose key file  for SFTP.
+**Change**
+* Animation when the Project closed.
+* Removed Redbox alert view instead to Log console.
+**Append**
+* Crypto server settings.
+* Notify console. (however I need more time added all error notification)
+
+
 ###Version 1.1.9###
 **Fixed**
 * Fixed to the bug, Could not see the all icons when launch brackets by the mac, linux.
