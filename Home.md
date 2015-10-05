@@ -13,7 +13,7 @@ Welcome to the brackets-synapse wiki!
 * Could not use any auth key
 **Change**
 * Any file icon.
-* moved the notify console to extension panel.
+* Moved the notify console to extension panel.
 
 ##Version 1.2.0###
 **Fixed**
