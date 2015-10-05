@@ -11,6 +11,7 @@ Welcome to the brackets-synapse wiki!
 * Some symlink problem.
 * Too many connection problem.
 * Could not use any auth key
+
 **Change**
 * Any file icon.
 * Moved the notify console to extension panel.
