@@ -6,6 +6,15 @@ Welcome to the brackets-synapse wiki!
 
 ##Release Note##
 
+##Version 1.2.1###
+**Fixed**
+* Some symlink problem.
+* Too many connection problem.
+* Could not use any auth key
+**Change**
+* Any file icon.
+* moved the notify console to extension panel.
+
 ##Version 1.2.0###
 **Fixed**
 * Treeview scrollbar could not scroll to bottom.
