@@ -7,6 +7,15 @@ Welcome to the brackets-synapse wiki!
 ##Release Note##
 
 ##Version 1.2.1###
+
+**NOTE**
+
+If there is trouble in the server setting related, remove all setting then restart brackets, 
+and reenter setting again.
+After you clean install, if the remaining previous setting,
+check to brackets.json file. ([Debug]->[Open Preferehce File])
+
+
 **Fixed**
 * Some symlink problem.
 * Too many connection problem.
@@ -15,6 +24,7 @@ Welcome to the brackets-synapse wiki!
 **Change**
 * Any file icon.
 * Moved the notify console to extension panel.
+* Changed the server setting save method.
 
 ##Version 1.2.0###
 **Fixed**
