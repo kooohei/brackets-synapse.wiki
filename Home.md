@@ -6,6 +6,29 @@ Welcome to the brackets-synapse wiki!
 
 ##Release Note##
 
+##Version 1.2.5##
+**Change**
+* lodash, moment not required for upload to B.E.R.
+(I can't registerd extension to Brackets Extension Registry, I dont have any idea about this issue)
+
+##Version 1.2.4###
+**Fixed**
+* Code referctoring.
+* Append source comments.
+
+
+
+##Version 1.2.3###
+**Fixed**
+* Fixed expected the code.
+* FileTreeView.js code refactoring.
+* And some console messages.
+
+##Version 1.2.2###
+**Fixed**
+* Fixed to some icons.
+* Remove unuse required.
+
 ##Version 1.2.1###
 
 **NOTE**
