@@ -9,7 +9,8 @@ Welcome to the brackets-synapse wiki!
 ##Version 1.2.5##
 **Change**
 * lodash, moment not required for upload to B.E.R.
-(I can't registerd extension to Brackets Extension Registry, I dont have any idea about this issue)
+
+(I could not registerd extension to Brackets Extension Registry, I dont have any idea about this issue)
 
 ##Version 1.2.4###
 **Fixed**
