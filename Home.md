@@ -6,6 +6,15 @@ Welcome to the brackets-synapse wiki!
 
 ##Release Note##
 
+##Version 1.2.7##
+**Fixed**
+* Could not launch on Ubuntu.
+
+##Version 1.2.6##
+
+**Fixed**
+* Fixed illegal grammer.
+
 ##Version 1.2.5##
 **Change**
 * lodash, moment not required for upload to B.E.R.
