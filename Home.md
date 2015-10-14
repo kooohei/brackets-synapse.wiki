@@ -6,6 +6,31 @@ Welcome to the brackets-synapse wiki!
 
 ##Release Note##
 
+##Version 1.2.82##
+**Fixed**
+* there are 2 problem in the computed path function.
+  I beat it.
+
+**Change**
+* Append actual paths (src, dest) to error message when occure uploaded problem.
+
+##Version 1.2.81##
+**Fixed**
+* Fix the following modification.
+
+##Version 1.2.80##
+**Fixed**
+* I have identified the problem!! I win!!
+  I had a dream that.
+  however, related symlink problem was there.
+  but "still not uplllllllllll" omg
+
+##Version 1.2.71-73##
+**Fixed**
+* investigated to upload problem.
+  the investigated the file upload problem.
+  still now..
+
 ##Version 1.2.7##
 **Fixed**
 * Could not launch on Ubuntu.
