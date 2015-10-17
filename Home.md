@@ -9,6 +9,7 @@ Welcome to the brackets-synapse wiki!
 **Fixed**
 * Could not touched overflow items at server list panel.
 * and some other problem based on the adove.
+　(mainly bug on each platform)
 
 ##Version 1.2.82##
 **Fixed**
