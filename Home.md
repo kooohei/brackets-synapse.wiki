@@ -5,6 +5,10 @@ Welcome to the brackets-synapse wiki!
 1. Want to sortable treeview file list.It will supported to desc and asc
 
 ##Release Note##
+##Version 1.2.84##
+**Fixed**
+* Ignored the document save function.
+
 ##Version 1.2.83##
 **Fixed**
 * Could not touched overflow items at server list panel.
