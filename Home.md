@@ -5,6 +5,17 @@ Welcome to the brackets-synapse wiki!
 1. Want to sortable treeview file list.It will supported to desc and asc
 
 ##Release Note##
+##Version 1.2.86##
+**Change**
+* It got to be able to toggling Working Files panel.
+  basically, reopen the working files panel by the toggle button for that,
+  but It automatically open when the new files appended to the panel
+ (for it has become insufficient by the current working files)
+
+##Version 1.2.85##
+**Change**
+* Open the Server list at just the extension launched.
+
 ##Version 1.2.84##
 **Fixed**
 * Ignored the document save function.
