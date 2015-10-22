@@ -9,7 +9,8 @@ Welcome to the brackets-synapse wiki!
 **Change**
 * It got to be able to toggling Working Files panel.
   basically, reopen the working files panel by the toggle button for that,
-  but It automatically open when the new files appended to the panel
+  but It automatically open when the new files appended to the panel.
+
  (for it has become insufficient by the current working files)
 
 ##Version 1.2.85##
