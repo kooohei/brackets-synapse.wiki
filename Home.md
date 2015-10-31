@@ -5,6 +5,13 @@ Welcome to the brackets-synapse wiki!
 1. Want to sortable treeview file list.It will supported to desc and asc
 
 ##Release Note##
+##Version 1.2.89##
+**Fixed**
+* Unable created file to server on Ubuntu.
+Thanks @neurosoup
+* the version number is not update on the main panel when after update from reboot.
+* remove wrong class on the FileTreeView style.
+
 ##Version 1.2.86##
 **Change**
 * It got to be able to toggling Working Files panel.
