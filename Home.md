@@ -5,6 +5,12 @@ Welcome to the brackets-synapse wiki!
 1. Want to sortable treeview file list.It will supported to desc and asc
 
 ##Release Note##
+
+##Version 1.2.90##
+**Fixed**
+* Treeview Sort function
+Thanks @isteinvids 
+
 ##Version 1.2.89##
 **Fixed**
 * Unable created file to server on Ubuntu.
