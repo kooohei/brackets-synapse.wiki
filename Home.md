@@ -10,6 +10,7 @@ Welcome to the brackets-synapse wiki!
 **Fixed**
 * Treeview Sort function
 Thanks @isteinvids 
+* and some problem.
 
 ##Version 1.2.89##
 **Fixed**
